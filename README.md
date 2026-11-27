@@ -69,7 +69,7 @@
       <img src="https://streak-stats.demolab.com?user=Ganesha-2005-MAX&theme=dark&hide_border=true" />
     </td>
     <td>
-      <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Ganesha-2005-MAX&layout=compact&theme=dark" />
+      
     </td>
   </tr>
 </table>
