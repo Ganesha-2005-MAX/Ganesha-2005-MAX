@@ -68,8 +68,5 @@
     <td>
       <img src="https://streak-stats.demolab.com?user=Ganesha-2005-MAX&theme=dark&hide_border=true" />
     </td>
-    <td>
-      
-    </td>
   </tr>
 </table>
